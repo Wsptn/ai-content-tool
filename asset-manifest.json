@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/ai-content-tool/static/css/main.5c224a6b.css",
+    "main.js": "/ai-content-tool/static/js/main.3c24eff1.js",
+    "static/js/453.6df56199.chunk.js": "/ai-content-tool/static/js/453.6df56199.chunk.js",
+    "index.html": "/ai-content-tool/index.html",
+    "main.5c224a6b.css.map": "/ai-content-tool/static/css/main.5c224a6b.css.map",
+    "main.3c24eff1.js.map": "/ai-content-tool/static/js/main.3c24eff1.js.map",
+    "453.6df56199.chunk.js.map": "/ai-content-tool/static/js/453.6df56199.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5c224a6b.css",
+    "static/js/main.3c24eff1.js"
+  ]
+}
